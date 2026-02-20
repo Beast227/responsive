@@ -39,9 +39,9 @@ function Footer() {
                     <p>Privacy</p>
                 </div>
                 <div className="col-span-full flex justify-between w-full max-w-50 ">
-                    <MessageCircleCodeIcon size={30}/>
+                    <MessageCircleCodeIcon size={30} />
                     <Twitter size={30} />
-                    <Youtube size={30}/>
+                    <Youtube size={30} />
                 </div>
             </div>
         </footer>
